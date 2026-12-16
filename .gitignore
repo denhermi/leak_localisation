@@ -1,0 +1,13 @@
+# Ajouté le 2026-12-16 lors du nettoyage avant premier push GitHub
+_archive_avant_github/
+__pycache__/
+*.pyc
+.vs/
+venv/
+.vscode/
+*.bin
+*.rpt
+temp*.inp
+debugtest.inp
+network_sim*.inp
+*.log
